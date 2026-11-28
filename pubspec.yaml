@@ -12,5 +12,15 @@ dependencies:
   http: ^1.2.0
   url_launcher: ^6.2.0
 
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.1
+
 flutter:
   uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icone.png"
+  adaptive_icon_background: "#0A0F24"
+  adaptive_icon_foreground: "assets/icone.png"
