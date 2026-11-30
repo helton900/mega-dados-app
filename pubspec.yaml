@@ -1,7 +1,7 @@
 name: mega_dados
 description: Mega Dados - baixar videos das redes sociais
 publish_to: "none"
-version: 1.0.0+1
+version: 1.2.0+3
 
 environment:
   sdk: ">=3.0.0 <4.0.0"
@@ -10,7 +10,14 @@ dependencies:
   flutter:
     sdk: flutter
   http: ^1.2.0
+  dio: ^5.4.0
+  path_provider: ^2.1.0
+  gal: ^2.3.0
+  open_filex: ^4.5.0
   url_launcher: ^6.2.0
+  receive_sharing_intent: ^1.8.0
+  flutter_local_notifications: ^17.2.0
+  share_plus: ^10.0.0
 
 dev_dependencies:
   flutter_launcher_icons: ^0.14.1
