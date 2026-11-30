@@ -42,10 +42,12 @@ jobs:
         run: |
           GRADLE=app/android/app/build.gradle.kts
           if [ -f "$GRADLE" ]; then
+            sed -i 's|compileSdk = .*|compileSdk = 37|' $GRADLE
             sed -i 's|compileOptions {|compileOptions {\n        isCoreLibraryDesugaringEnabled = true|' $GRADLE
             printf '\ndependencies {\n    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.4")\n}\n' >> $GRADLE
           else
             GRADLE=app/android/app/build.gradle
+            sed -i 's|compileSdk .*|compileSdk 37|' $GRADLE
             sed -i 's|compileOptions {|compileOptions {\n        coreLibraryDesugaringEnabled true|' $GRADLE
             printf '\ndependencies {\n    coreLibraryDesugaring "com.android.tools:desugar_jdk_libs:2.1.4"\n}\n' >> $GRADLE
           fi
